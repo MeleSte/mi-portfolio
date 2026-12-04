@@ -49,7 +49,7 @@ section{padding-block:clamp(56px,9vw,128px)}
 
 /* botones */
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border:2px solid var(--blue);background:var(--blue);color:var(--white);font:500 15px var(--font);letter-spacing:.2em;text-decoration:none;cursor:pointer;transition:background .15s,color .15s;border-radius: 4px;}
-.btn:hover{background:var(--white);color:var(--blue)}
+.btn:hover{background:transparent;color:var(--blue)}
 .btn.line{background:transparent;color:var(--blue)}.btn.line:hover{background:var(--blue);color:var(--white)}
 .on-blue .btn{background:var(--white);color:var(--blue);border-color:var(--white)}
 .on-blue .btn:hover{background:transparent;color:var(--white)}
@@ -94,11 +94,11 @@ section{padding-block:clamp(56px,9vw,128px)}
 .tags li{padding:4px 12px;border:1.5px solid currentColor;font-size:13px;font-weight:600;border-radius: 4px;}
 .proj p.d-text{max-width:52ch;opacity:.92}
 .proj details{margin-top:20px;border-top:1.5px solid currentColor;padding-top:6px;max-width:56ch}
-.proj summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:15px}
+.proj summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700;font-size:15px;letter-spacing: 1px;}
 .proj details ul{display:grid;gap:10px;padding:6px 0 4px;font-size:15px}
 .proj details li{padding-left:18px;position:relative}
 .proj details li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background: var(--ink);border-radius: 50%}
-.proj .go{display:inline-block;margin-top:22px;margin-right: 22px;font-weight:700;font-size:15px;text-underline-offset:4px}
+.proj .go{margin-top:22px;margin-right: 22px;font-weight:700;font-size:15px;text-underline-offset:4px}
 
 /* servicios */
 .svc h2{font-size:clamp(44px,6vw,80px);color:var(--blue);margin-bottom:clamp(24px,4vw,48px)}
@@ -254,7 +254,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <h3 class="d">Vrein.ai</h3>
   <p class="sub">Plataforma de Marketing Automation e Inteligencia Artificial</p>
   <p class="d-text">Desarrollo de branding e identidad visual, definiendo una marca coherente con su propósito. Desde 2017 acompaño su crecimiento como UI Designer y maquetadora.</p>
-  <details open><summary>Qué hice</summary><ul>
+  <details open><summary>QUÉ HICE</summary><ul>
    <li>Brandbook completo: sistema de color, tipografía y uso de logo, como estándar para materiales internos y externos.</li>
    <li>Diseño de sitio web, landing pages, CRM y campañas de email, con una experiencia digital orientada a conversión.</li>
    <li>Interfaces y experiencia de usuario para CRM/CRP, centradas en segmentación, automatización y claridad operativa.</li>
@@ -262,8 +262,8 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
    <li>Videos demostrativos del agente, contenido para redes y slides para Nueral, su asistente virtual de IA.</li>
    <li>Copy institucional (sección Corporativos) y entregas iterativas con feedback de marketing y producto.</li>
   </ul></details>
-  <a class="go" href="vrein.html">Ver caso completo ↗</a>
-  <a class="go" href="https://vrein.ai/desafio.html" target="_blank">vrein.ai ↗</a>
+  <a class="btn go" href="vrein.html">Ver caso completo ↗</a>
+  <a class="btn go line" href="https://vrein.ai/desafio.html" target="_blank">vrein.ai ↗</a>
  </div>
 </div></article>
 
@@ -274,7 +274,8 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <h3 class="d">UAMI.AI</h3>
   <p class="sub">Soluciones de inteligencia artificial conversacional para empresas</p>
   <p class="d-text">Producción de contenido audiovisual para redes sociales, alineado con la estrategia digital y el posicionamiento de marca.</p>
-  <a class="go" href="https://uami.ai" target="_blank">uami.ai ↗</a>
+  <a class="btn go" href="uami.html">Ver caso completo ↗</a>
+  <a class="btn go line" href="https://uami.ai" target="_blank">uami.ai ↗</a>
  </div>
 </div></article>
 
@@ -285,7 +286,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <h3 class="d">Megatone</h3>
   <p class="sub">Electrónica Megatone S.R.L. · Tecnología, electrodomésticos y artículos para el hogar</p>
   <p class="d-text">Diseño, implementación y puesta en marcha del ecommerce en VTEX.</p>
-  <a class="go" href="https://www.electronicamegatonesrl.com/" target="_blank">electronicamegatonesrl.com ↗</a>
+  <a class="btn go line" href="https://www.electronicamegatonesrl.com/" target="_blank">electronicamegatonesrl.com ↗</a>
  </div>
 </div></article>
 
@@ -296,7 +297,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <h3 class="d">Foton Line</h3>
   <p class="sub">Empresa dedicada a la fotografía de eventos deportivos</p>
   <p class="d-text">Diseño y construcción del sitio web.</p>
-  <a class="go" href="https://fotonline.com.ar" target="_blank">fotonline.com.ar ↗</a>
+  <a class="btn go line" href="https://fotonline.com.ar" target="_blank">fotonline.com.ar ↗</a>
  </div>
 </div></article>
 
@@ -307,7 +308,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
   <h3 class="d">KM40ECO</h3>
   <p class="sub">Ecosistema de experiencias, diseño y producción</p>
   <p class="d-text">Diseño y construcción del sitio, más presentaciones comerciales para turismo.</p>
-  <a class="go" href="https://www.km40eco.com.ar" target="_blank">km40eco.com.ar ↗</a>
+  <a class="btn go line" href="https://www.km40eco.com.ar" target="_blank">km40eco.com.ar ↗</a>
  </div>
 </div></article>
 </div>
